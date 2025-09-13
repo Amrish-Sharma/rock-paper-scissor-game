@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container text-center mt-5">
+        <h1 class="mb-4">Rock, Paper, Scissors</h1>
+        <div class="row">
+            <div class="col">
+                <h2>User: <span id="user-score">0</span></h2>
+            </div>
+            <div class="col">
+                <h2>AI: <span id="ai-score">0</span></h2>
+            </div>
+        </div>
+        <div class="row mt-4">
+            <div class="col">
+                <h3>Your Choice</h3>
+                <div id="user-choice" class="choice-display"></div>
+            </div>
+            <div class="col">
+                <h3>AI's Choice</h3>
+                <div id="ai-choice" class="choice-display"></div>
+            </div>
+        </div>
+        <div class="row mt-4">
+            <div class="col">
+                <button class="btn btn-outline-primary choice-btn" data-choice="rock">
+                    <img src="https://img.icons8.com/ios-filled/100/000000/rock.png" alt="Rock">
+                </button>
+                <button class="btn btn-outline-success choice-btn" data-choice="paper">
+                    <img src="https://img.icons8.com/ios-filled/100/000000/paper.png" alt="Paper">
+                </button>
+                <button class="btn btn-outline-danger choice-btn" data-choice="scissors">
+                    <img src="https://img.icons8.com/ios-filled/100/000000/scissors.png" alt="Scissors">
+                </button>
+            </div>
+        </div>
+        <div class="row mt-4">
+            <div class="col">
+                <h3 id="result"></h3>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

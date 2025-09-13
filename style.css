@@ -1,0 +1,13 @@
+.choice-btn img {
+    width: 100px;
+    height: 100px;
+}
+
+.choice-display {
+    min-height: 120px;
+}
+
+.choice-display img {
+    width: 100px;
+    height: 100px;
+}
